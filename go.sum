@@ -1,0 +1,4 @@
+golang.org/x/image v0.15.0 h1:GIsW3skSdPTiz/DXYHqEEQ5DyzvbQ2c/U8hT915CydY=
+golang.org/x/image v0.15.0/go.mod h1:HUYqC05R2ZcZ3ejNQsIHQDQiwWM4JBqmm6MKANTp4LE=
+golang.org/x/text v0.14.0 h1:yMfAQ1VyJkQh8reg3ayF6S70CrvGMx9GNGVSVkdRjsc=
+golang.org/x/text v0.14.0/go.mod h1:18ZOQIKpY8NJVqYksKHtTdi31H5itFRjB5/qKTNYzSU=

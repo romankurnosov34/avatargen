@@ -1,0 +1,16 @@
+# Binaries
+avatargen
+avatargen.exe
+*.exe
+
+# Output images
+output/
+*.png
+
+# Go workspace
+*.out
+coverage.out
+
+# OS
+.DS_Store
+Thumbs.db
